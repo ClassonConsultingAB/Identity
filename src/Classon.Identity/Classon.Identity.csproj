@@ -14,7 +14,7 @@
 
     <ItemGroup>
       <PackageReference Include="Azure.Core" Version="1.65.0" />
-      <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.15" />
+      <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.16" />
     </ItemGroup>
 
     <ItemGroup>
